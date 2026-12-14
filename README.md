@@ -1,22 +1,17 @@
 # Nameshwar Rajput — Professional Portfolio
 
-A responsive personal portfolio website built with plain HTML, CSS and JavaScript.
+Updated using the uploaded Master CV as the source for professional details.
 
 ## Files
-- `index.html` — page content and structure
-- `style.css` — layout, colours and responsive styling
+- `index.html` — website content
+- `style.css` — responsive styling
 - `script.js` — mobile navigation and footer year
-- `assets/` — place your CV PDF and optional project screenshots here
+- `assets/Nameshwar_Rajput_Master_CV.pdf` — downloadable Master CV
 
-## Before publishing
-1. Replace `YOUR_EMAIL@example.com` in `index.html` with your professional email.
-2. Replace the LinkedIn link with your actual profile URL.
-3. Add your CV at `assets/Nameshwar_Rajput_CV.pdf` (or update the link).
-4. Verify every project description and add real screenshots/repository links.
-5. Review all text for accuracy before sharing with recruiters.
+## Before sharing publicly
+- Review all statements and project descriptions for accuracy.
+- The phone number has intentionally not been displayed on the public website.
+- Confirm that the email and LinkedIn links are correct.
+- Add genuine project screenshots and repository links where available.
 
-## Run locally
-Open `index.html` in a web browser.
-
-## Publish
-Create a GitHub repository, upload all files and folders, then import the repository into Netlify.
+Upload the contents of this folder to the root of the connected GitHub repository. Netlify should redeploy automatically after the commit.
